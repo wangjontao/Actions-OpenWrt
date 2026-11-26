@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "board": true,
+    "ubi_110_5MiB": true,
+    "spi_chip_select_1": true,
+    "nmbm_enabled": true,
+    "factory_mac_offset": true,
+    "factory_eeprom": true,
+    "lan1_to_lan4": true,
+    "wan_integrated_phy": true,
+    "closed_wifi_eeprom_reference": true,
+    "mac_base_nvmem": true,
+    "ram_256MiB": true
+  },
+  "passed": true,
+  "method": "cpp + dtc using pinned MTK 6.6 DTSI; static only, no hardware boot"
+}
