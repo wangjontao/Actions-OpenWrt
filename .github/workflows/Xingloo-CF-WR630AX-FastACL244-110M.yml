@@ -1,3 +1,4 @@
+# Validated Xingloo 110.5 MiB hardware port; FastACL 2.4.4 only.
 name: Xingloo CF-WR630AX FastACL 2.4.4 110.5MiB
 on:
   workflow_dispatch: {}
