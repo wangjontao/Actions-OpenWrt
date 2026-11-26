@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: GPL-2.0-or-later OR MIT
+// Candidate 110.5 MiB UBI layout. Requires matching bootloader mtdparts.
+#include "mt7981b-xingloo-cf-wr630ax.dts"
+/ {
+	model = "Xingloo CF-WR630AX (110.5 MiB U-Boot layout)";
+	compatible = "xingloo,cf-wr630ax-ubootmod", "mediatek,mt7981";
+};
+&ubi { reg = <0x580000 0x6e80000>; };

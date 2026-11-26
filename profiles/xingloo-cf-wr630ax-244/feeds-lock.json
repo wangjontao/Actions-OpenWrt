@@ -1,0 +1,18 @@
+{
+  "packages": {
+    "repo": "immortalwrt/packages",
+    "sha": "f064f96a8d95ef490f515548021defe77d4e1c92"
+  },
+  "luci": {
+    "repo": "immortalwrt/luci",
+    "sha": "24db9bf864646cfd5bd2176e95fa6d7a136115a6"
+  },
+  "routing": {
+    "repo": "openwrt/routing",
+    "sha": "00619bc7bc60d8b67ecc490121e45298b122cd6e"
+  },
+  "telephony": {
+    "repo": "openwrt/telephony",
+    "sha": "92892fa285360b8981f62bf4e0a097e6449e7e33"
+  }
+}
